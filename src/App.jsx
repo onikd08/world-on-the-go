@@ -3,7 +3,9 @@ import "./App.css";
 import Countries from "./components/Countries/Countries";
 
 const fetchCountries = async () => {
-  const res = await fetch("https://restcountries.com/v3.1/all?fields=name");
+  const res = await fetch(
+    "https://restcountries.com/v3.1/all?fields=name,flags,population"
+  );
   return res.json();
 };
 
